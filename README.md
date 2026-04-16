@@ -14,7 +14,7 @@ El objetivo de la aplicación es ayudar al usuario a aprovechar los ingredientes
 - `frontend/`: aplicación desarrollada en Flutter
 - `backend/`: lógica de servidor y servicios del proyecto
 - `pruebas/`: pruebas realizadas y evidencias
-- `docs/`: documentación adicional del proyecto
+- `documentacion/`: documentación adicional del proyecto
 
 ## Tecnologías utilizadas
 
